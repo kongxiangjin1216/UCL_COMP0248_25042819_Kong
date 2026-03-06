@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# logs / outputs
+outputs/
+runs/
+logs/
+
+# datasets
+data/
+dataset/
+final_data/
+
+# model weights
+*.pt
+*.pth
+*.ckpt
+
+# cache
+*.cache
